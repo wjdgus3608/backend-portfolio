@@ -60,7 +60,21 @@
 - 매일 배치 기반 리밸런싱
 - Claude Code · Telegram 연동을 활용한 AI 중심 개발
 
-> 대시보드 화면 및 시스템 구성도는 이미지 자료 추가 후 공개 예정
+#### 통합 운영 대시보드
+
+전략별 자산 현황과 손익, 누적 자산 추이 및 전략 성과 지표를 확인할 수 있습니다.
+
+<p align="center">
+  <img src="./대시보드1.JPG" alt="Quant Hunter 통합 운영 대시보드" width="100%"/>
+</p>
+
+#### OKX 전략 모니터링
+
+OKX 전략의 포지션 상태, 매수·매도 신호와 리밸런싱 이력을 확인할 수 있습니다.
+
+<p align="center">
+  <img src="./대시보드2.JPG" alt="Quant Hunter OKX 전략 모니터링" width="100%"/>
+</p>
 
 ### 💹 Trading & Data Projects
 
