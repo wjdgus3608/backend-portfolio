@@ -4,27 +4,21 @@
 
 은행 금융 거래 시스템 개발·운영 경험을 바탕으로, 대용량 배치 처리와 외부 시스템 연계, 데이터 정합성 개선 및 트레이딩 시스템 구축을 수행해 왔습니다.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Banking_IT-6%2B_Years-1f6feb?style=for-the-badge" alt="Banking IT 6+ years"/>
-  <img src="https://img.shields.io/badge/Backend-Java%20%7C%20Spring-239a65?style=for-the-badge" alt="Java Spring"/>
-  <img src="https://img.shields.io/badge/Quant-3_Strategies-8250df?style=for-the-badge" alt="3 trading strategies"/>
-  <img src="https://img.shields.io/badge/Batch-3_Days_%E2%86%92_1_Hour-d97706?style=for-the-badge" alt="Batch performance"/>
-</p>
 
 ---
 
-## 👨‍💻 Experience
+## 👨‍💻 경력
 
-### KB Kookmin Bank · 2020.07 – Present
+### KB국민은행 · 2020.07 – 현재
 
-| Period | Service / Role | Key Experience |
+| 기간 | 담당 서비스·업무 | 주요 경험 |
 |---|---|---|
-| 2026.10 – Present | **Star Teens** · 병행 | Spring 클라우드 백엔드, API 개발·개선, DB 설계, 배치·배포·운영 |
-| 2024.12 – Present | **KB Star Banking** | Java 금융 거래 전문 서버, 회원·미션·참여 이력·혜택 지급 서비스 개발 및 운영 |
-| 2023.06 – 2024.12 | **Liiv Next** | 클라우드 MSA 백엔드, 제휴·이벤트 API, 금융 서비스 유지보수 및 장애 분석 |
-| 2021.03 – 2023.06 | **Municipal Treasury** | IBM Mainframe COBOL 계정계 거래, 지점 단말 연계, 회계 보고서 및 인터넷 금고 개발 |
+| 2026.10 – 현재 | **스타틴즈** · 병행 | Spring 클라우드 백엔드, API 개발·개선, DB 설계, 배치·배포·운영 |
+| 2024.12 – 현재 | **KB스타뱅킹** | Java 금융 거래 전문 서버, 회원·미션·참여 이력·혜택 지급 서비스 개발 및 운영 |
+| 2023.06 – 2024.12 | **리브넥스트** | 클라우드 MSA 백엔드, 제휴·이벤트 API, 금융 서비스 유지보수 및 장애 분석 |
+| 2021.03 – 2023.06 | **시금고** | IBM Mainframe COBOL 계정계 거래, 지점 단말 연계, 회계 보고서 및 인터넷 금고 개발 |
 
-## 🚀 Highlights
+## 🚀 주요 성과
 
 <details>
 <summary><strong>⚡ Batch Performance · 약 3일 → 1시간</strong></summary>
@@ -46,12 +40,12 @@
 
 ---
 
-## 🛠️ Selected Projects
+## 🛠️ 주요 프로젝트
 
 ### 📈 Quant Hunter
 **멀티마켓 퀀트 트레이딩 시스템**
 
-| Market | Integration | Strategies |
+| 시장 | 연동 API | 전략 수 |
 |---|---|---:|
 | 국내 주식 | 한국투자증권 OpenAPI | 2 |
 | 가상자산 | OKX API | 1 |
@@ -76,7 +70,7 @@ OKX 전략의 포지션 상태, 매수·매도 신호와 리밸런싱 이력을 
   <img src="./대시보드2.JPG" alt="Quant Hunter OKX 전략 모니터링" width="100%"/>
 </p>
 
-### 💹 Trading & Data Projects
+### 💹 트레이딩·데이터 프로젝트
 
 | Project | Description | Key Technologies |
 |---|---|---|
@@ -93,9 +87,9 @@ OKX 전략의 포지션 상태, 매수·매도 신호와 리밸런싱 이력을 
 
 ---
 
-## 🧰 Technical Skills
+## 🧰 기술 스택
 
-| Category | Stack |
+| 구분 | 기술 |
 |---|---|
 | Language | Java, COBOL, JavaScript, SQL |
 | Backend | Spring Boot, Spring WebFlux, Spring Batch, JSP |
@@ -105,7 +99,7 @@ OKX 전략의 포지션 상태, 매수·매도 신호와 리밸런싱 이력을 
 | Tools | Git, Eclipse, IntelliJ, Claude Code |
 | Financial API | 한국투자증권, OKX, Upbit, Binance |
 
-## 🔍 Engineering Focus
+## 🔍 기술적 강점
 
 - **Batch Processing** — 대량 데이터 처리, chunk 기반 실행, 실패 구간 재실행, 체크포인트
 - **Database** — 조회 SQL 및 인덱스 검토, 배치 성능 개선
@@ -114,4 +108,4 @@ OKX 전략의 포지션 상태, 매수·매도 신호와 리밸런싱 이력을 
 
 ---
 
-<sub>개인 프로젝트는 각 프로젝트 README에서 상세 내용과 시스템 구성도를 확인할 수 있습니다.</sub>
+<sub>개인 프로젝트의 상세 내용과 시스템 구성도는 각 프로젝트 README에서 확인할 수 있습니다.</sub>
