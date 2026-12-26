@@ -21,19 +21,19 @@
 ## 🚀 주요 성과
 
 <details>
-<summary><strong>⚡ Batch Performance · 약 3일 → 1시간</strong></summary>
+<summary><strong>⚡ 배치 처리 성능 개선 · 약 3일 → 1시간</strong></summary>
 
 대용량 배치 SQL을 검토해 대용량 테이블의 인덱스 누락을 확인하고 인덱스 추가를 진행했습니다. DBA의 옵티마이저 통계정보 갱신 이후 처리 시간이 약 3일에서 1시간으로 단축됐습니다.
 </details>
 
 <details>
-<summary><strong>🔄 Transaction & Data Consistency</strong></summary>
+<summary><strong>🔄 거래 처리 및 데이터 정합성</strong></summary>
 
 중복 요청에 대한 서버 검증, 중요 거래의 트랜잭션 롤백, 외부 파일 연계 결과 로그 및 정정 처리 등 금융 서비스 운영 과정에서 데이터 정합성을 관리했습니다.
 </details>
 
 <details>
-<summary><strong>🧩 Safe Change in Shared Services</strong></summary>
+<summary><strong>🧩 공통 기능의 안정적인 변경</strong></summary>
 
 공통 기능 변경의 영향 범위를 고려해 특정 서비스의 예약 승인 거래에 한정한 대체 로직을 적용했습니다. 예약 승인과 일반 거래를 각각 개발환경에서 검증해 기존 흐름의 영향을 확인했습니다.
 </details>
@@ -72,7 +72,7 @@ OKX 전략의 포지션 상태, 매수·매도 신호와 리밸런싱 이력을 
 
 ### 💹 트레이딩·데이터 프로젝트
 
-| Project | Description | Key Technologies |
+| 프로젝트 | 설명 | 주요 기술 |
 |---|---|---|
 | [trade_pro_public](./trade_pro_public/README.md) | Upbit 자동매매 · 실거래/모의거래/로그/웹 모니터링 모듈 분리 | Java, Spring Boot, Batch, MySQL, Docker |
 | [star_stock](./star_stock/README.md) | 한국투자증권 API 기반 국내 주식 데이터 수집 및 눌림목 종목 추천 | Java, Spring Boot, JPA, MySQL |
@@ -80,7 +80,7 @@ OKX 전략의 포지션 상태, 매수·매도 신호와 리밸런싱 이력을 
 | [esc2-project](./esc2-project/README.md) | Binance 데이터 수집, 전략 백테스트 및 자동매매 구현 | Java, Spring Boot, MySQL, Redis |
 | [feedbot](./feedbot/README.md) | 해외 배당주 데이터 수집, 후보 필터링 및 가상투자 시뮬레이션 | Java, Selenium, Spring Boot |
 
-### 📰 Economic News Telegram Alert
+### 📰 경제 뉴스 텔레그램 알림
 
 - 경제 주요 기사 및 일정 정보를 수집해 매일 오전 8시 Telegram 알림
 - 미국 주요 기사, 주요 인사 발언, 금리 결정 일정 등 시장 정보 정리
@@ -91,20 +91,20 @@ OKX 전략의 포지션 상태, 매수·매도 신호와 리밸런싱 이력을 
 
 | 구분 | 기술 |
 |---|---|
-| Language | Java, COBOL, JavaScript, SQL |
-| Backend | Spring Boot, Spring WebFlux, Spring Batch, JSP |
-| Database | DB2, MySQL, Oracle, Redis |
-| Infrastructure | Linux, Kubernetes, Docker, Jenkins |
-| Integration | 금융 거래 전문, MCI/EAI, 전용망 파일 연계, OpenAPI |
-| Tools | Git, Eclipse, IntelliJ, Claude Code |
-| Financial API | 한국투자증권, OKX, Upbit, Binance |
+| 언어 | Java, COBOL, JavaScript, SQL |
+| 백엔드 | Spring Boot, Spring WebFlux, Spring Batch, JSP |
+| 데이터베이스 | DB2, MySQL, Oracle, Redis |
+| 인프라 | Linux, Kubernetes, Docker, Jenkins |
+| 시스템 연계 | 금융 거래 전문, MCI/EAI, 전용망 파일 연계, OpenAPI |
+| 개발 도구 | Git, Eclipse, IntelliJ, Claude Code |
+| 금융 API | 한국투자증권, OKX, Upbit, Binance |
 
 ## 🔍 기술적 강점
 
-- **Batch Processing** — 대량 데이터 처리, chunk 기반 실행, 실패 구간 재실행, 체크포인트
-- **Database** — 조회 SQL 및 인덱스 검토, 배치 성능 개선
-- **Reliability** — 중복 요청 검증, 트랜잭션 처리, 외부 연계 결과 모니터링·정정
-- **Trading Platform** — 시계열 데이터 수집, 전략 백테스트, 모의·실거래 구조 분리
+- **배치 처리** — 대량 데이터 처리, chunk 기반 실행, 실패 구간 재실행, 체크포인트
+- **데이터베이스** — 조회 SQL 및 인덱스 검토, 배치 성능 개선
+- **안정성** — 중복 요청 검증, 트랜잭션 처리, 외부 연계 결과 모니터링·정정
+- **트레이딩 플랫폼** — 시계열 데이터 수집, 전략 백테스트, 모의·실거래 구조 분리
 
 ---
 
